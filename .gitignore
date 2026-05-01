@@ -1,0 +1,50 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === Virtual Environments ===
+venv/
+.venv/
+env/
+.env.local
+*.virtualenv
+
+# === Environment Variables — NEVER commit API keys ===
+.env
+
+# === Knowledge Base Data (auto-generated, not source code) ===
+ai_regulation_kb.json
+
+# === Streamlit ===
+.streamlit/secrets.toml
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# === Logs & Temp ===
+*.log
+*.tmp
+*.bak
+logs/
+temp/
+tmp/
+
+# === Test / scratch files ===
+test_tools.py
+scratch/
